@@ -6,8 +6,8 @@ import pytime_utils/ops
 
 test "converts seconds to nanoseconds":
   var value: PyTime
-  value.fromSecondsObject(5, prRoundUp)
-  check value == 5 * SEC_TO_NS
+  value.fromSecondsObject(2, prRoundUp)
+  check value == 2 * SEC_TO_NS
 
 test "rounds fractional seconds down":
   var value: PyTime
