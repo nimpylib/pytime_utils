@@ -17,7 +17,7 @@ proc from_float(tp; value: float, round; unit_to_ns: int) =
   d = round(d, round)
 
   # See comments in `float_to_denominator`
-  if not ( PyTime.low.float <= d  and d < -PyTime.high.float):
+  if not ( PyTime.low.float <= d  and d < -PyTime.low.float):
     tp = 0
     time_t_overflow()
   tp = Pytime d
